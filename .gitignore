@@ -1,0 +1,29 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+.claude/
+.idea/
+
+Debug/
+Release/
+
+# Файлы пользователя
+*.user
+*.suo
+*.cache
+*.tmp
+
+# NuGet папки
+packages/
+
+# Файлы настроек
+appsettings.Development.json
+appsettings.Local.json
+
+# Другие системные файлы
+*.log
+*.pid
+*.seed
+*.pid.lock
